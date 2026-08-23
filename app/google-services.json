@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "949589676499",
+    "firebase_url": "https://shop-f873f-default-rtdb.firebaseio.com",
+    "project_id": "shop-f873f",
+    "storage_bucket": "shop-f873f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949589676499:android:d7145c3a6f3f33b0e35f26",
+        "android_client_info": {
+          "package_name": "com.example.shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "949589676499-d19tvahlv9779uppao4pvdunnqkgf60l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shop",
+            "certificate_hash": "8de86700a36572db1683b2e4f3dcd5e69f93465f"
+          }
+        },
+        {
+          "client_id": "949589676499-bak0e6moivasu2p3q2kfu9o9u4tj59h4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP6Ze57jTBWd05uLeISDzK0I1bZVuukfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "949589676499-bak0e6moivasu2p3q2kfu9o9u4tj59h4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
